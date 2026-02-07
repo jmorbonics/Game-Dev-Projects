@@ -1,0 +1,31 @@
+# Ignore Binaries, Intermediate, and Saved folders
+Binaries/
+Intermediate/
+Saved/
+
+# Ignore Derived Data Cache
+DerivedDataCache/
+
+# Ignore user-specific files
+*.suo
+*.user
+*.userprefs
+*.log
+*.vs
+.vscode/
+
+# Ignore build artifacts
+*.pdb
+*.obj
+*.exe
+*.dll
+
+# Ignore temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Ignore system files
+.DS_Store
+Thumbs.db
